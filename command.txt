@@ -1,0 +1,9 @@
+git  remote add origin
+git status//
+
+git add . // adding all codes 
+git status
+
+git commit -m "message here "
+
+git push // set upstream to main
