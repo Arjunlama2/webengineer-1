@@ -1373,6 +1373,7 @@ function addTask(event) {
 }
 
 function renderTask() {
+  // asdashdasdigsafnausf
   let string = "";
   tasks.reverse().forEach((el, index) => {
     string += `<li>${el} <button onclick="deleteTask(${index})">Delete</button> </li> `;
